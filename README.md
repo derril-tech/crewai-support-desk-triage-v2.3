@@ -2,8 +2,6 @@
 **Powered by CrewAI + OpenAI**
 
 
-🌐 **[View Live Application](https://crewai-support-desk-triage.vercel.app/)**
-
 > **Intelligent support ticket triage at scale. Paste a ticket, watch three AI agents analyze it in real-time, and get instant severity assessment with actionable resolution steps—no human bottleneck.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -297,9 +295,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-
-[Live Demo](https://crewai-support-desk-triage.vercel.app/)
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
